@@ -155,7 +155,7 @@
                   <a href="#" class="read-more"><span>Explore Blogs</span><i class="bi bi-arrow-right"></i></a>
             </div>
             <div class="col-lg-6">
-              <form action="../aryson-mail.php" method="post" role="form" class="php-email-form" id="myForm">
+              <form action="<?php echo admin_url('admin-post.php'); ?>" method="post">
                 <div class="row">   
                   <div class="col-md-6 form-group mt-4">
                     <input type="text" name="fname" class="form-control" id="inputname" placeholder="First Name" required="">
@@ -166,6 +166,7 @@
                   <div class="form-group mt-4">
                     <input type="email" class="form-control" name="email" id="inputEmail4" placeholder="Your Email" required="">
                   </div>
+                  <input type="hidden" name="action" value="custom_form">
                   <div class="form-group mt-4">
                     <select class="form-select" name="options" id="inlineFormCustomSelectPref" required="">
                     <option value="" selected="selected">Select location</option>

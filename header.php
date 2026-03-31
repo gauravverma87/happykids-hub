@@ -21,7 +21,7 @@
                         </svg>
                      </div>
                      <div class="strip-l-text">
-                        <p>173 - ITEHARA, Near Nx-One Society, Greater Noida</p>
+                        <p>173 - HappyKidsy, Greater Noida</p>
                      </div>
                   </div>
                </div>
@@ -41,7 +41,7 @@
                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
                               <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/>
                            </svg>
-                           contact@therakidsnoida.com
+                           contact@HappyKidsnoida.com
                         </p>
                      </div>
                   </div>
@@ -50,7 +50,7 @@
             <nav class="navbar navbar-expand-lg navbar-light bg-light">
                <div class="container">
                   <a class="navbar-brand" href="#">
-                  <img src="https://www.therakidsnoida.com/resource/thera-kids-logo1.png" width="200" alt="My Website">
+                  <img src="<?php bloginfo('template_directory') ?> /dit/img/logo.png" width="200" alt="My Website">
                   </a>
                   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                   <span class="navbar-toggler-icon"></span>
